@@ -2,6 +2,7 @@
   "expo": {
     "name": "Cold Bite",
     "slug": "cold-bite",
+    "owner": "prinxcys",
     "version": "1.0.0",
     "orientation": "landscape",
     "icon": "./assets/icon.png",
@@ -12,7 +13,8 @@
     },
     "updates": {
       "checkAutomatically": "ON_LOAD",
-      "fallbackToCacheTimeout": 0
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/10596ac2-5c68-47b2-84a2-7ff4ff9bbdf8"
     },
     "ios": {
       "bundleIdentifier": "com.princxys.coldbite",
@@ -30,6 +32,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "10596ac2-5c68-47b2-84a2-7ff4ff9bbdf8"
+      }
     }
   }
 }
